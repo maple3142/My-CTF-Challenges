@@ -1,0 +1,10 @@
+{
+	"name": "bot",
+	"version": "1.0.0",
+	"main": "app.js",
+	"license": "MIT",
+	"dependencies": {
+		"express": "^4.22.3",
+		"puppeteer-core": "^25.12.0"
+	}
+}

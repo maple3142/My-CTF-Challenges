@@ -1,0 +1,13 @@
+{
+  "name": "work",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "audit:workspace": "node tools/audit-workspace.mjs"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}

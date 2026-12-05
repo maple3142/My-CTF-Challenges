@@ -1,0 +1,9 @@
+node_modules
+.next
+log
+.git
+.env
+.env.local
+.local/*
+!.local/jwt-public
+!.local/jwt-private

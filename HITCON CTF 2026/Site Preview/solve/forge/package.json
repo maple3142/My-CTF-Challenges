@@ -1,0 +1,16 @@
+{
+	"name": "previewer-forge",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"pollute": "node --conditions react-server pollute.mjs",
+		"read-log": "node --conditions react-server read-log.mjs"
+	},
+	"dependencies": {
+		"jsonwebtoken": "9.0.3",
+		"next": "16.4.0",
+		"react": "19.3.0",
+		"react-dom": "19.3.0"
+	}
+}

@@ -73,6 +73,13 @@ This is some challenges I created for CTF competitions.
 | [MRSA](<HITCON CTF 2025/MRSA>)         | Crypto   | RSA, LLL      | ★★★☆       |
 | [Paranoid](<HITCON CTF 2025/Paranoid>) | Crypto   | ZKP, k-list   | ★★★★       |
 
+## HITCON CTF 2026
+
+| Name                                           | Category | Tags             | Difficulty |
+| ---------------------------------------------- | -------- | ---------------- | ---------- |
+| [oct](<HITCON CTF 2026/oct>)                   | Crypto   | Octonion, LLL    | ★★         |
+| [Site Preview](<HITCON CTF 2026/Site Preview>) | Web      | Next.js, XSS, PP | ★★★☆       |
+
 ## ImaginaryCTF 2023
 
 | Name                                                       | Category | Tags               | Difficulty |
